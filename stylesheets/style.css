@@ -2,10 +2,10 @@
 :root{
 	--headerheight:70px;
 	--color1:rgb(128, 193, 255);
-	--color2:rgb(131, 182, 236);
+	--color2:rgb(36, 0, 240);
 	--text-color:rgb(255,255,255);
-  --text-highlight-color:rgb(220,240,245);
-	--accent-color:rgb(45,45,255);
+  --text-highlight-color:rgb(220,200,245);
+	--accent-color:rgb(108, 84, 250);
 }
 *{
 	margin:0;
